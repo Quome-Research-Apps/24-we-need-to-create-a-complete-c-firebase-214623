@@ -1,0 +1,1 @@
+{"name": "24-we-need-to-create-a-complete-c-firebase-214623", "spec": {"port": 8000, "containers": [{"image": "", "name": "24-we-need-to-create-a-complete-c-firebase-214623", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
